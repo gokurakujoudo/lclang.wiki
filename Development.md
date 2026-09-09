@@ -60,6 +60,10 @@ produced are uploaded even when verification fails. Because the gate fails fast,
 a failure before pytest produces no test report, and a documentation failure
 prevents behavioral reports from being generated. The README coverage badge
 states the enforced 100% requirement; measured results are in each run's reports.
+The PyPI version badge reads `info.version` from PyPI's project JSON through
+Shields' dynamic JSON badge with a five-minute badge cache. It follows published
+versions without editing the README; upstream PyPI and browser caches may add
+delay. The standard Shields PyPI badge can retain a version for three hours.
 
 Every push to the persistent `release` branch publishes its wheel and source
 distribution to PyPI after the full quality gate and builds pass. Prepare a
@@ -135,7 +139,7 @@ Actions deployment mechanism.
 
 ## Project logo
 
-The canonical [PNG logo](https://github.com/gokurakujoudo/lclang/blob/71da88fe7b6f94977f9e9723c6dc14c3e08501d3/site/assets/logo.png) lives in `site/assets/`.
+The canonical [PNG logo](https://github.com/gokurakujoudo/lclang/blob/ac045a6487d6b3b2bb57aa25f8b063c0a18bd320/site/assets/logo.png) lives in `site/assets/`.
 Its white L-shaped path represents requested work; the separate mint node
 represents a value waiting to be requested. Blue encloses the evaluation context.
 Use the same asset in the site navigation, footer and favicon, README, and Wiki
@@ -191,4 +195,4 @@ See [Architecture and module layout](https://github.com/gokurakujoudo/lclang/wik
 dependency direction.
 
 ---
-[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/71da88fe7b6f94977f9e9723c6dc14c3e08501d3/docs/development/README.md).
+[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/ac045a6487d6b3b2bb57aa25f8b063c0a18bd320/docs/development/README.md).

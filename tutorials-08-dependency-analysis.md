@@ -139,4 +139,4 @@ Frame graph after changing host bindings because it is an immutable snapshot.
 [Previous: Errors and inspection](https://github.com/gokurakujoudo/lclang/wiki/tutorials-07-errors-and-inspection) | [Next: Command-line applications](https://github.com/gokurakujoudo/lclang/wiki/tutorials-09-command-line-applications) | [Return to the series introduction](https://github.com/gokurakujoudo/lclang/wiki/Tutorials)
 
 ---
-[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/71da88fe7b6f94977f9e9723c6dc14c3e08501d3/docs/tutorials/08-dependency-analysis.md).
+[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/ac045a6487d6b3b2bb57aa25f8b063c0a18bd320/docs/tutorials/08-dependency-analysis.md).
