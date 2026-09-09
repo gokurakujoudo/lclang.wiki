@@ -139,4 +139,4 @@ state your calculation needs.
 [Next: Modules and Frames](https://github.com/gokurakujoudo/lclang/wiki/tutorials-02-modules-and-frames) | [Return to the series introduction](https://github.com/gokurakujoudo/lclang/wiki/Tutorials)
 
 ---
-[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/55b569094cad01d4eaa0f0ca6674ee8b0c498c0a/docs/tutorials/01-expressions-and-values.md).
+[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/ffe6fd6ad8bc3b9d5cd77af94b834793bbb5a4f7/docs/tutorials/01-expressions-and-values.md).

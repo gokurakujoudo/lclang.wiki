@@ -404,4 +404,4 @@ For exact syntax and API contracts, use the [reference index](https://github.com
 For an even smaller first run, see the [Quick Start Guide](https://github.com/gokurakujoudo/lclang/wiki/quick-start).
 
 ---
-[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/55b569094cad01d4eaa0f0ca6674ee8b0c498c0a/docs/tutorials/README.md).
+[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/ffe6fd6ad8bc3b9d5cd77af94b834793bbb5a4f7/docs/tutorials/README.md).

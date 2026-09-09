@@ -134,4 +134,4 @@ the work being diagnosed.
 [Previous: Caching and recalculation](https://github.com/gokurakujoudo/lclang/wiki/tutorials-06-caching-and-recalculation) | [Next: Dependency analysis](https://github.com/gokurakujoudo/lclang/wiki/tutorials-08-dependency-analysis) | [Return to the series introduction](https://github.com/gokurakujoudo/lclang/wiki/Tutorials)
 
 ---
-[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/55b569094cad01d4eaa0f0ca6674ee8b0c498c0a/docs/tutorials/07-errors-and-inspection.md).
+[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/ffe6fd6ad8bc3b9d5cd77af94b834793bbb5a4f7/docs/tutorials/07-errors-and-inspection.md).

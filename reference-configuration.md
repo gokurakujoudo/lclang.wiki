@@ -166,4 +166,4 @@ sandboxing. Evaluation retains the ordinary powers of host-provided values and
 callables.
 
 ---
-[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/55b569094cad01d4eaa0f0ca6674ee8b0c498c0a/docs/reference/configuration.md).
+[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/ffe6fd6ad8bc3b9d5cd77af94b834793bbb5a4f7/docs/reference/configuration.md).

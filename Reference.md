@@ -18,4 +18,4 @@
 - [Unified process logging](https://github.com/gokurakujoudo/lclang/wiki/reference-logger)
 
 ---
-[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/55b569094cad01d4eaa0f0ca6674ee8b0c498c0a/docs/reference/README.md).
+[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/ffe6fd6ad8bc3b9d5cd77af94b834793bbb5a4f7/docs/reference/README.md).
