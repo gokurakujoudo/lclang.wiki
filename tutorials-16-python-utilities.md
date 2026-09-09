@@ -200,4 +200,4 @@ each application explicit about the subsystem and lifecycle it has adopted.
 [Previous: Case Study: Energy Settlement Workflow](https://github.com/gokurakujoudo/lclang/wiki/tutorials-15-energy-settlement-workflow) | [Return to the series introduction](https://github.com/gokurakujoudo/lclang/wiki/Tutorials)
 
 ---
-[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/ffe6fd6ad8bc3b9d5cd77af94b834793bbb5a4f7/docs/tutorials/16-python-utilities.md).
+[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/71da88fe7b6f94977f9e9723c6dc14c3e08501d3/docs/tutorials/16-python-utilities.md).

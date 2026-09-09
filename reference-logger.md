@@ -257,8 +257,8 @@ for console, file and combined output. Console targets the null device to avoid
 terminal-rendering variability. Startup, thread creation, and queue drain are
 outside the producer measurement. This measures admission capacity, not sustained
 disk throughput; an unbounded queue can grow when producers outpace the writer.
-The checked-in [measurement sample](https://github.com/gokurakujoudo/lclang/blob/ffe6fd6ad8bc3b9d5cd77af94b834793bbb5a4f7/docs/development/logger-benchmark.json) records
+The checked-in [measurement sample](https://github.com/gokurakujoudo/lclang/blob/71da88fe7b6f94977f9e9723c6dc14c3e08501d3/docs/development/logger-benchmark.json) records
 the host and Python version and is not a portable performance guarantee.
 
 ---
-[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/ffe6fd6ad8bc3b9d5cd77af94b834793bbb5a4f7/docs/reference/logger.md).
+[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/71da88fe7b6f94977f9e9723c6dc14c3e08501d3/docs/reference/logger.md).

@@ -1,1 +1,1 @@
-Published from [ffe6fd6ad8bc](https://github.com/gokurakujoudo/lclang/tree/ffe6fd6ad8bc3b9d5cd77af94b834793bbb5a4f7). Documentation is maintained and tested in the source repository.
+Published from [71da88fe7b6f](https://github.com/gokurakujoudo/lclang/tree/71da88fe7b6f94977f9e9723c6dc14c3e08501d3). Documentation is maintained and tested in the source repository.
