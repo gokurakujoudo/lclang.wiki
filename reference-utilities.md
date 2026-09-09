@@ -88,4 +88,4 @@ raise `TypeError`. With `masked=True`, the result is `*masked*` and no renderer
 runs; the masking marker is independent of the validated budget.
 
 ---
-[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/7e75beddd3846be4002fbacbf55cd72db2807c56/docs/reference/utilities.md).
+[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/55b569094cad01d4eaa0f0ca6674ee8b0c498c0a/docs/reference/utilities.md).

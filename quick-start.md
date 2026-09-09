@@ -62,4 +62,4 @@ Next, use the [tutorials and examples](https://github.com/gokurakujoudo/lclang/w
 [reference index](https://github.com/gokurakujoudo/lclang/wiki/Reference).
 
 ---
-[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/7e75beddd3846be4002fbacbf55cd72db2807c56/docs/quick-start.md).
+[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/55b569094cad01d4eaa0f0ca6674ee8b0c498c0a/docs/quick-start.md).

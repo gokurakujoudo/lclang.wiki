@@ -648,4 +648,4 @@ evaluate Frames, or open log files.
 [Previous: Tree workflows](https://github.com/gokurakujoudo/lclang/wiki/tutorials-14-tree-workflows) | [Next: Python utilities for downstream applications](https://github.com/gokurakujoudo/lclang/wiki/tutorials-16-python-utilities) | [Return to the series introduction](https://github.com/gokurakujoudo/lclang/wiki/Tutorials)
 
 ---
-[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/7e75beddd3846be4002fbacbf55cd72db2807c56/docs/tutorials/15-energy-settlement-workflow.md).
+[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/55b569094cad01d4eaa0f0ca6674ee8b0c498c0a/docs/tutorials/15-energy-settlement-workflow.md).

@@ -157,4 +157,4 @@ inspection, and lifecycle rules.
 [Previous: Business-day calendars](https://github.com/gokurakujoudo/lclang/wiki/tutorials-11-business-day-calendars) | [Next: Scoped values and Frame evaluation](https://github.com/gokurakujoudo/lclang/wiki/tutorials-13-scoped-values-and-frame-evaluation) | [Return to the series introduction](https://github.com/gokurakujoudo/lclang/wiki/Tutorials)
 
 ---
-[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/7e75beddd3846be4002fbacbf55cd72db2807c56/docs/tutorials/12-production-patterns.md).
+[Edit the tested source](https://github.com/gokurakujoudo/lclang/blob/55b569094cad01d4eaa0f0ca6674ee8b0c498c0a/docs/tutorials/12-production-patterns.md).
